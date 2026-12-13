@@ -3,7 +3,7 @@
 <head> Unit A Lab
 Exploring Cultural Heritage and Digital Preservation
     <meta charset="UTF-8">
-</head>
+</head> 
 
 <body>
 
