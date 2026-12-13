@@ -1,9 +1,7 @@
 <!DOCTYPE html>
 <html>
-<head>
-title: Unit A Lab
-description: Exploring Cultural Heritage and Digital Preservation
-    <title>Unit A Lab</title>
+<head> Unit A Lab
+Exploring Cultural Heritage and Digital Preservation
     <meta charset="UTF-8">
 </head>
 
